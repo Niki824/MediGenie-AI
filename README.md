@@ -339,51 +339,59 @@ venv/
 
 ## Demo
 
-A step-by-step demonstration video shows:
+## Demo Video
 
-1. Landing page and 3D Medi
-2. Registration and dashboard welcome
-3. AI health chat
-4. Rule-based risk result
-5. Medical report OCR result
-6. Doctor finder
-7. Appointment management
-8. Medicine reminder scheduling
+[![Watch the MediGenie AI Demo](docs/screenshots/landing-page.png)](https://github.com/Niki824/MediGenie-AI/releases/tag/v1.0.0)
 
-Add the final public video link here after uploading it to LinkedIn, YouTube, or Google Drive:
+▶️ **[Watch the full step-by-step MediGenie AI demo](https://github.com/Niki824/MediGenie-AI/releases/tag/v1.0.0)**
 
-```text
-Demo video: Add public link
-```
+The demonstration includes:
 
+1. Landing page and interactive 3D Medi
+2. Demonstration registration and login
+3. Voice-enabled dashboard
+4. Educational AI health chat
+5. Rule-based health risk estimation
+6. OCR-based medical report analysis
+7. Demonstration doctor finder and appointments
+8. Medicine reminders and optional SMS
 ---
 
 ## Screenshots
 
-Create a folder such as:
+## Screenshots
 
-```text
-docs/screenshots/
-```
+### Landing Page
 
-Recommended screenshots:
+![MediGenie AI landing page](docs/screenshots/landing-page.png)
 
-- Landing page
-- Dashboard with Medi
-- AI Health Chat
-- Risk Prediction result
-- Medical Report analysis
-- Doctor Finder
-- Appointment confirmation
-- Medicine Reminder
+### Voice-Enabled Dashboard
 
-Then add them to this README using:
+![MediGenie AI dashboard](docs/screenshots/dashboard.png)
 
-```md
-![MediGenie dashboard](docs/screenshots/dashboard.png)
-```
+### AI Health Chat
 
----
+![AI Health Chat](docs/screenshots/ai-health-chat.png)
+
+### Rule-Based Risk Estimation
+
+![Risk prediction result](docs/screenshots/risk-prediction-result.png)
+
+### Medical Report Analyzer
+
+![Medical report analysis result](docs/screenshots/medical-report-result.png)
+
+### Doctor Finder
+
+![Doctor directory](docs/screenshots/find-doctors.png)
+
+### Appointment Management
+
+![Appointment management](docs/screenshots/appointments.png)
+
+### Medicine Reminders
+
+![Medicine reminder](docs/screenshots/medicine-reminder.png)
 
 ## Educational Disclaimer
 
@@ -406,10 +414,6 @@ For urgent or serious symptoms, contact local emergency services or a qualified 
 ## License
 
 This project is currently shared for educational and portfolio purposes.
-
-You may add an MIT License later if you want others to reuse, modify, and distribute the code under the MIT terms.
-
----
 
 <div align="center">
 
