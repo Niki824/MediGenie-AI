@@ -341,9 +341,9 @@ venv/
 
 ## Demo Video
 
-[![Watch the MediGenie AI Demo](docs/screenshots/landing-page.png)](https://github.com/Niki824/MediGenie-AI/releases/tag/v1.0.0)
+[![Watch the MediGenie AI Demo](docs/screenshots/landing-page.png)](https://drive.google.com/file/d/1ewUocCk9GgmazrKkHQ8Y1zCjzo2DuH-3/view?usp=drive_link)
 
-▶️ **[Watch the full step-by-step MediGenie AI demo](https://github.com/Niki824/MediGenie-AI/releases/tag/v1.0.0)**
+▶️ **[Watch the full step-by-step MediGenie AI demo](https://drive.google.com/file/d/1ewUocCk9GgmazrKkHQ8Y1zCjzo2DuH-3/view?usp=drive_link)**
 
 The demonstration includes:
 
@@ -356,8 +356,6 @@ The demonstration includes:
 7. Demonstration doctor finder and appointments
 8. Medicine reminders and optional SMS
 ---
-
-## Screenshots
 
 ## Screenshots
 
