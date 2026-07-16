@@ -1,0 +1,253 @@
+.dashboard-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, #123a5c, #071426 45%);
+  padding: 60px 8%;
+}
+
+.dashboard-container {
+  max-width: 1300px;
+  margin: auto;
+}
+
+.dashboard-hero {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 32px;
+  align-items: center;
+  margin-bottom: 36px;
+}
+
+.dashboard-tag {
+  color: #00e5ff;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.dashboard-hero h1 {
+  font-size: 54px;
+  margin: 18px 0;
+}
+
+.dashboard-hero p {
+  color: #b5c7d3;
+  font-size: 18px;
+  max-width: 650px;
+  line-height: 1.7;
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.dashboard-actions button {
+  border: none;
+  padding: 14px 26px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #2563eb, #00e5ff);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dashboard-actions .outline-btn {
+  background: transparent;
+  border: 1px solid rgba(0, 229, 255, 0.45);
+}
+
+.dashboard-medi-card,
+.dashboard-card {
+  background: rgba(16, 34, 58, 0.72);
+  border: 1px solid rgba(0, 229, 255, 0.18);
+  border-radius: 28px;
+  padding: 34px;
+  box-shadow: 0 0 35px rgba(0, 229, 255, 0.08);
+}
+
+.dashboard-medi-card {
+  min-height: 520px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transform: translateY(45px);
+}
+
+.dashboard-medi-card h2 {
+  font-size: 44px;
+  margin-top: 15px;
+}
+
+.dashboard-medi-card p {
+  color: #b5c7d3;
+  margin: 12px 0;
+  margin-top: 8px;
+}
+
+.dashboard-medi-card span {
+  color: #00e5ff;
+}
+
+.medi-scene {
+  width: 100%;
+  height: 300px;
+  margin-bottom: 25px;
+}
+
+.medi-avatar {
+  width: 100%;
+  height: 420px;
+}
+
+.medi-info {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.status {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 6px 16px;
+  border-radius: 30px;
+  background: #00e5ff20;
+  color: #00e5ff;
+  font-size: 14px;
+}
+
+.medi-info small {
+  display: block;
+  color: #8aa3b8;
+  margin-top: 8px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.dashboard-card {
+  transition: 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(0, 229, 255, 0.5);
+}
+
+.dashboard-icon {
+  font-size: 34px;
+  margin-bottom: 16px;
+}
+
+.dashboard-card h3 {
+  margin-bottom: 10px;
+}
+
+.dashboard-card p {
+  color: #b5c7d3;
+  line-height: 1.6;
+}
+
+.speech-bubble {
+  background: rgba(0, 229, 255, 0.15);
+  border: 1px solid rgba(0, 229, 255, 0.5);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 18px;
+  max-width: 260px;
+  margin: 0 auto 15px;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  animation: bubblePop 0.35s ease;
+  box-shadow: 0 0 18px rgba(0,229,255,.35);
+}
+
+@keyframes bubblePop {
+  from {
+    transform: scale(.8);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 900px) {
+  .dashboard-medi-card {
+    transform: none;
+  }
+}
+/* Match the Dashboard Medi card with the landing-page card */
+.dashboard-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 490px;
+  align-items: center;
+  gap: 70px;
+  margin-bottom: 45px;
+}
+
+.dashboard-medi-card {
+  width: 100%;
+  max-width: 490px;
+  min-height: 500px;
+  padding: 20px 35px 32px;
+  margin-left: auto;
+
+  box-sizing: border-box;
+  transform: none;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashboard-medi-card .medi-avatar {
+  width: 100%;
+  height: 330px;
+  min-height: 330px;
+}
+
+.dashboard-medi-card .medi-info {
+  width: 100%;
+  margin-top: -15px;
+  padding: 0;
+  text-align: center;
+}
+
+.dashboard-medi-card .medi-info h2 {
+  margin: 0 0 10px;
+}
+
+.dashboard-medi-card .medi-info .status {
+  display: inline-flex;
+  margin-bottom: 10px;
+}
+
+.dashboard-medi-card .medi-info p {
+  margin: 6px 0;
+}
+
+.dashboard-medi-card .medi-info small {
+  display: block;
+  margin-top: 5px;
+}
+
+@media (max-width: 1000px) {
+  .dashboard-hero {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .dashboard-medi-card {
+    max-width: 490px;
+    margin: 0 auto;
+  }
+}

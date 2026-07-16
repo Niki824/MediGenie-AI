@@ -1,0 +1,1 @@
+pip install fastapi "uvicorn[standard]" python-multipart python-dotenv twilio easyocr numpy pymupdf pillow

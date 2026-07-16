@@ -1,0 +1,141 @@
+.risk-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, #123a5c, #071426 45%);
+  padding: 60px 8%;
+  color: white;
+}
+
+.risk-container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.risk-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.risk-header span {
+  color: #00e5ff;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.risk-header h1 {
+  font-size: 46px;
+  margin: 16px 0;
+}
+
+.risk-header p {
+  color: #b5c7d3;
+}
+
+.risk-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 28px;
+}
+
+.risk-form,
+.risk-result {
+  background: rgba(16, 34, 58, 0.75);
+  border: 1px solid rgba(0, 229, 255, 0.18);
+  border-radius: 30px;
+  padding: 35px;
+}
+
+.risk-form input,
+.risk-form select {
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 15px;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 229, 255, 0.22);
+  background: rgba(7, 20, 38, 0.85);
+  color: white;
+  outline: none;
+}
+
+.risk-form button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #2563eb, #00e5ff);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.risk-result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.score-circle {
+  width: 180px;
+  height: 180px;
+  margin: 25px 0;
+  border-radius: 50%;
+  border: 8px solid #00e5ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 42px;
+  font-weight: 800;
+  box-shadow: 0 0 35px rgba(0, 229, 255, 0.25);
+}
+
+.risk-result p {
+  color: #b5c7d3;
+  text-align: center;
+}
+
+.analyzing {
+  color: #00e5ff;
+  font-size: 20px;
+  margin-top: 25px;
+  font-weight: 600;
+  animation: pulse 1.2s infinite;
+}
+
+.risk-level {
+  color: #00ffd1;
+  margin-bottom: 14px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 0.4;
+    transform: scale(0.98);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+
+  100% {
+    opacity: 0.4;
+    transform: scale(0.98);
+  }
+}
+
+.score-circle.low-risk {
+  border-color: #00ffd1;
+  box-shadow: 0 0 35px rgba(0, 255, 209, 0.35);
+}
+
+.score-circle.medium-risk {
+  border-color: #ffd166;
+  box-shadow: 0 0 35px rgba(255, 209, 102, 0.35);
+}
+
+.score-circle.high-risk {
+  border-color: #ff4d6d;
+  box-shadow: 0 0 35px rgba(255, 77, 109, 0.35);
+}

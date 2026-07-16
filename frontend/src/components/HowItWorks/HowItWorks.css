@@ -1,0 +1,64 @@
+.how-section {
+  padding: 100px 8%;
+}
+
+.how-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.how-header span {
+  color: #00e5ff;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.how-header h2 {
+  font-size: 48px;
+  margin-top: 15px;
+}
+
+.how-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.step-card {
+  position: relative;
+  background: rgba(16, 34, 58, 0.65);
+  border: 1px solid rgba(0, 229, 255, 0.15);
+  border-radius: 24px;
+  padding: 35px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(0, 229, 255, 0.45);
+  box-shadow: 0 0 30px rgba(0, 229, 255, 0.15);
+}
+
+.step-number {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: #00e5ff;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.step-icon {
+  font-size: 50px;
+  margin: 15px 0;
+}
+
+.step-card h3 {
+  margin: 15px 0;
+}
+
+.step-card p {
+  color: #b5c7d3;
+  line-height: 1.7;
+}
